@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Гороскоп</title>
+  <link rel="stylesheet" href="9c.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ваш гороскоп</h1>
+    
+    <div class="input-group">
+      <label for="birthDate">Дата рождения:</label>
+      <input type="date" id="birthDate" placeholder="ДД.ММ.ГГГГ">
+    </div>
+
+    <div class="radio-group">
+      <label>
+        <input type="radio" name="horoscopeDay" value="today" checked> Сегодня
+      </label>
+      <label>
+        <input type="radio" name="horoscopeDay" value="tomorrow"> Завтра
+      </label>
+      <label>
+        <input type="radio" name="horoscopeDay" value="dayAfterTomorrow"> Послезавтра
+      </label>
+    </div>
+
+    <div id="horoscopeResult" class="horoscope-result"></div>
+  </div>
+
+  <script src="9j.js"></script>
+</body>
+</html>
